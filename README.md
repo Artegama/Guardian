@@ -1,4 +1,4 @@
-# Guardian
+# Guardian Password Manager
 
 Guardian is a secure, easy-to-use password manager designed to help you store, manage, and protect your passwords. With features like encryption, and password generation, Guardian makes it easier than ever to keep your online accounts safe.
 
