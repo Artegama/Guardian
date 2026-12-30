@@ -19,7 +19,7 @@ Guardian is a personal password manager, and while we take extensive measures to
 
 
 > [!WARNING]
-> **Beta Software — v0.4.0 Beta 1**
+> **Beta Software - v0.4.0 Beta 1**
 >
 > Guardian Password Manager is currently under active development.
 > Bugs, unexpected behavior, and compatibility issues may occur.
